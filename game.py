@@ -1,1 +1,1 @@
-print("the best game ever!")
+print("hello world")
